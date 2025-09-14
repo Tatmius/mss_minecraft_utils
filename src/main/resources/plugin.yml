@@ -1,0 +1,13 @@
+name: mss_minecraft_utils
+version: "1.0-SNAPSHOT"
+main: net.tatmius.mss_minecraft_utils.MssMinecraftUtilsPlugin
+api-version: "1.21"
+commands:
+  mss:
+    description: pluginのテスト用コマンド
+    usage: /mss [ping|help]
+    permission: mss.use
+  glowpet:
+    description: ペットを発光させるコマンド
+    usage: /glowpet <mobType> [radius]
+    permission: mss.glowpet

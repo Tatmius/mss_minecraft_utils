@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Keep Gradle Wrapper files (commit these)
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Java
+*.class
+
+# Logs / archives
+*.log
+*.log.*
+*.gz
+*.zip
+*.tar
+*.tar.gz
+
+# Minecraft server runtime (Paper/Spigot)
+run/
+
+# Local env
+.env
+.env.*
+*.env
+
+
